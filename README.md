@@ -20,7 +20,7 @@
 
 ## Полезные ссылки
 - Техническое задание
-- Доска задач (Trello)
+- Доска задач (https://trello.com/invite/b/6a04eafc022443f830114c03/ATTIbeeaaac5bc040b14ea18b22d16aaefa66D90FC95/medibook-задачи)
 
 ## Как запустить проект
 ```bash
